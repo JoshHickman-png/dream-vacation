@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Donna's dream watch</title>
+<meta name="claude:search" content="An interactive selection of twelve pre-owned women's Rolex watches in solid gold and two-tone gold, with drawn watch faces, prices, sizes, filters, favorites, side-by-side comparison and links to each seller listing. Burgundy velvet and gold jewelry-box look. Also a watch picker, gift chooser or shortlist.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--wine:light-dark(#5a1230,#3a0b1f);--deep:light-dark(#430b22,#280614);--bg:light-dark(#fff8f7,#1c0b12);--ink:light-dark(#35101f,#f8e9ea);--soft:light-dark(#76505e,#cba9b3);--line:light-dark(#ecd5d8,#4a2432);--tray:light-dark(#f7e3e4,#321520);--acc:light-dark(#a3154b,#ff9dba);--onacc:light-dark(#fff,#3a0b1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:21px}p{margin:0;max-width:66ch}
+button,select,input{font:inherit;color:inherit}button,.btn{min-height:44px;border:0;border-radius:99px;padding:0 18px;font-weight:600;cursor:pointer;background:var(--tray);color:var(--ink);display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+#hero{background:radial-gradient(circle at 25% 45%,#8a2350 0,var(--wine) 38%,var(--deep) 100%);color:#fff}
+#hero :focus-visible{outline-color:#fff}
+#hero .wrap{padding-block:28px 40px}
+.show{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px 56px;align-items:center;margin-top:12px}
+#big svg{width:100%;height:clamp(380px,54vw,600px);display:block}
+#info h2{margin-bottom:8px}#info .price{font:400 32px/1.2 Marcellus,Georgia,serif;margin:14px 0 2px}
+#info small{font-size:14px;color:#f1cfd8}
+#info dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin:20px 0;padding:18px 0;border-block:1px solid #ffffff3d}
+#info dt{font-size:14px;color:#f1cfd8}#info dd{margin:0;font-weight:600}
+.acts{display:flex;flex-wrap:wrap;gap:10px}.gold{background:#f0d28c;color:#35101f}.line{background:#ffffff1f;color:#fff}
+#tools{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;padding-block:32px 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+label{font-size:14px;color:var(--soft)}label.ck{display:flex;gap:10px;align-items:center;min-height:44px;font-size:16px;color:var(--ink)}
+input[type=checkbox]{width:22px;height:22px;accent-color:var(--acc)}input[type=range]{display:block;width:220px;max-width:100%;height:44px;accent-color:var(--acc);margin:0}
+select{display:block;height:44px;border-radius:10px;border:1px solid var(--soft);background:var(--bg);padding:0 12px;margin-top:2px}
+#count{padding-block:12px;color:var(--soft)}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding-bottom:48px}
+.card{background:var(--tray);border-radius:16px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.card.on{box-shadow:0 0 0 3px var(--acc)}
+.card .see{all:unset;box-sizing:border-box;cursor:pointer;flex:1;display:flex;flex-direction:column}.card .see:focus-visible{outline:3px solid var(--acc);outline-offset:-4px;border-radius:16px}
+.card svg{width:100%;height:270px;display:block}
+.card .t{padding:12px 16px 4px}.card p{font-size:14px;color:var(--soft);line-height:1.4;margin-top:4px}.card b{display:block;font-size:18px;margin-top:8px}
+.card .cmp{padding:0 16px 10px;font-size:15px}
+.love{position:absolute;right:10px;top:10px;width:44px;padding:0;background:var(--bg);font-size:20px}.love[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+#compare{background:var(--tray)}#compare .wrap,#pick .wrap{padding-block:40px}
+.scroll{overflow-x:auto;margin-top:16px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}thead svg{height:150px;width:110px;display:block}tbody th{color:var(--soft);font-weight:400}
+#sizes{display:flex;flex-wrap:wrap;gap:20px 36px;align-items:end;margin-top:20px}#sizes div{text-align:center;font-size:15px}#sizes i{display:block;border-radius:50%;margin:0 auto 8px;background:linear-gradient(135deg,#fbe9b4,#c99a3f)}#sizes i.q{background:linear-gradient(135deg,#f1f2f4,#9ea2aa)}
+#pick{background:var(--wine);color:#fff}#pick p{margin:8px 0 18px}#pick .btn,#pick button{background:#f0d28c;color:#35101f}
+textarea{display:block;width:100%;margin-top:14px;font:inherit;padding:12px;border-radius:10px;border:0;background:#fff;color:#35101f}
+footer{padding-block:28px 48px;font-size:14px;color:var(--soft)}footer p+p{margin-top:8px}[hidden]{display:none!important}
+@media(max-width:1000px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.show{grid-template-columns:minmax(0,1fr)}#big svg{height:380px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card svg{height:210px}.card .t{padding-inline:12px}.card .cmp{padding-inline:12px}h3{font-size:18px}thead svg{width:80px;height:120px}table{font-size:14px}th,td{padding-right:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+<section id="hero"><div class="wrap"><h1>Donna, which one is yours?</h1><div class="show"><div id="big"></div><div id="info" aria-live="polite"></div></div></div></section>
+<main class="wrap"><div id="tools"><div class="chips" id="chips" role="group" aria-label="Type of gold"></div>
+<label for="max">Up to <span id="maxv"></span><input type="range" id="max" min="7000" max="22000" step="500" value="22000"></label>
+<label for="sort">Sort by<select id="sort"><option value="pick">Best match first</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="new">Newest watch first</option></select></label>
+<label class="ck" for="mm"><input type="checkbox" id="mm">31mm only</label><label class="ck" for="av"><input type="checkbox" id="av">For sale now</label><label class="ck" for="fav"><input type="checkbox" id="fav">Favorites</label></div>
+<p id="count" role="status"></p><div id="grid"></div></main>
+<section id="compare"><div class="wrap"><h2>Side by side</h2><p id="cnote">Tick "Compare" on two or three watches to see them together here.</p><div class="scroll" id="ctab"></div>
+<h2 style="margin-top:40px">How big is 31mm?</h2><p>Case sizes in proportion, next to a US quarter.</p><div id="sizes"></div></div></section>
+<section id="pick"><div class="wrap"><h2 id="pt"></h2><p id="pp"></p><button id="copy">Copy my list</button><textarea id="note" rows="8" readonly hidden aria-label="List to copy"></textarea></div></section>
+<footer class="wrap"><p>Listings, prices and availability were read from bobswatches.com on December 25, 2026. Each is a single pre-owned watch, so it can sell at any time. Paying by credit card costs about 2.9% more on the listings checked. Tax is not included.</p><p>The watches here are drawings based on each listing, not photos. Follow the link on any watch for the real photos and full condition notes. This page is a personal wish list and is not connected to Rolex or Bob's Watches.</p></footer>
+<script>{
+const B='https://www.bobswatches.com/';
+/* metal: outer links + case, inner links, bezel. y yellow, r rose, s steel, w white gold */
+const W=[
+{id:'189178',n:'Tridor President',ref:'68279',mm:31,yr:1990,p:15495,kind:'solid',gold:'White, yellow and rose gold',c:'w',in:'tri',bz:'y',bt:'flute',br:'pres',brn:'President',dial:'peach',dn:'Champagne, diamond markers',mk:'dia',bp:"Bob's presentation box",u:'ladies-rolex-datejust-tridor-president-ref-68279',why:'The closest match to gold with highlights: a solid white gold watch with a yellow gold bezel and all three golds running down the center of the bracelet.'},
+{id:'195467',n:'Classic two-tone Jubilee',ref:'68273',mm:31,yr:1984,p:6995,kind:'yellow',gold:'Steel and yellow gold',c:'s',in:'y',bz:'y',bt:'flute',br:'jub',brn:'Jubilee',dial:'champ',dn:'Champagne, gold markers',mk:'bar',bp:"Bob's presentation box",u:'pre-owned-rolex-ladies-datejust-31-ref-68273-champagne-dial',why:'The look most people picture when they think of a ladies Rolex, and the lowest price here.'},
+{id:'195202',n:'Smooth two-tone Oyster',ref:'178243',mm:31,yr:2006,p:10595,kind:'yellow',gold:'Steel and yellow gold',c:'s',in:'y',bz:'y',bt:'smooth',br:'oys',brn:'Oyster',dial:'silver',dn:'Silver, gold markers',mk:'bar',bp:'Box',u:'pre-owned-lady-rolex-datejust-31-silver-dial-ref-178243',why:'Clean and understated, with a polished gold bezel. An easy one to wear every day.'},
+{id:'192669',n:'Slate with diamond VI',ref:'278273',mm:31,yr:2019,p:17595,kind:'yellow',gold:'Steel and yellow gold',c:'s',in:'y',bz:'y',bt:'flute',br:'oys',brn:'Oyster',dial:'slate',dn:'Slate, Roman, diamond VI',mk:'rom',bp:'Papers',u:'used-rolex-datejust-31-ref-278273-dark-grey-diamond-dial',why:'The newest watch for sale in this group. The dark dial makes the gold numerals stand out.'},
+{id:'193830',n:'Rose gold Jubilee',ref:'178271',mm:31,yr:2007,p:14595,kind:'rose',gold:'Steel and rose gold',c:'s',in:'r',bz:'r',bt:'flute',br:'jub',brn:'Jubilee',dial:'silver',dn:'Silver, diamond markers',mk:'dia',bp:'Box',u:'used-lady-rolex-datejust-31-jubilee-band-ref-178271-silver-diamond-dial',why:'Soft rose gold and small diamonds on a pale dial. The most romantic of the two-tones.'},
+{id:'192574',n:'Chocolate and diamonds',ref:'178341',mm:31,yr:2010,p:14995,kind:'rose',gold:'Steel and rose gold',c:'s',in:'r',bz:'r',bt:'scatter',br:'oys',brn:'Oyster',dial:'choc',dn:'Chocolate, Roman, diamond VI',mk:'rom',bp:"Bob's presentation box",u:'used-rolex-datejust-31-ref-178341-chocolate-dial',why:'A warm brown dial inside a rose gold bezel dotted with diamonds.'},
+{id:'191852',n:'Chocolate and diamonds II',ref:'178341',mm:31,yr:null,yt:'2011 to 2018',p:14995,kind:'rose',gold:'Steel and rose gold',c:'s',in:'r',bz:'r',bt:'scatter',br:'oys',brn:'Oyster',dial:'choc',dn:'Chocolate, Roman, diamond VI',mk:'rom',bp:"Bob's presentation box",u:'used-rolex-datejust-31-diamond-dial-and-bezel-ref-178341-chocolate-dial',why:'A slightly later example of the same model at the same price. Compare the photos and condition of both.'},
+{id:'193826',n:'Pearlmaster',ref:'69328',mm:29,yr:1995,p:21995,kind:'solid',gold:'Solid yellow gold',c:'y',in:'y',bz:'y',bt:'one',br:'pearl',brn:'Pearlmaster',dial:'mop',dn:'Mother-of-pearl, Roman',mk:'rom0',bp:"Bob's presentation box",u:'pre-owned-ladies-rolex-datejust-ref-69328-pearlmaster',why:'All gold and the nearest in size to 31mm that is for sale now. It wears like a piece of jewelry, with one diamond above the 12.'},
+{id:'194709',n:'Diamond dial President',ref:'79178',mm:26,yr:2001,p:18295,kind:'solid',gold:'Solid yellow gold',c:'y',in:'y',bz:'y',bt:'flute',br:'pres',brn:'President',dial:'champ',dn:'Champagne, diamond markers',mk:'dia',bp:'Box and papers',u:'pre-owned-lady-rolex-datejust-ref-79178-champagne-diamond-dial',why:'Full gold with diamond markers and its original box and papers. Smaller, at 26mm.'},
+{id:'196248',n:'Vintage gold President',ref:'69178',mm:26,yr:1983,p:11995,kind:'solid',gold:'Solid yellow gold',c:'y',in:'y',bz:'y',bt:'flute',br:'pres',brn:'President',dial:'champ',dn:'Champagne, gold markers',mk:'bar',bp:"Bob's presentation box",u:'used-lady-president-rolex-datejust-18k-yellow-gold-ref-69178',why:'The least expensive way into solid gold here. It has true 1980s style, in the smaller 26mm size.'},
+{id:'190530',n:'Gold President 31',ref:'278278',mm:31,yr:2023,p:null,kind:'solid',gold:'Solid yellow gold',c:'y',in:'y',bz:'y',bt:'flute',br:'pres',brn:'President',dial:'champ',dn:'Champagne, gold markers',mk:'bar',bp:'Box and papers',u:'pre-owned-ladies-rolex-datejust-31-ref-278278-18k-yellow-gold',why:'Exactly what you described: solid gold at 31mm. This one is not for sale now, but you can join the waitlist.'},
+{id:'278288',n:'Malachite and diamonds',ref:'278288',mm:31,yr:2020,p:null,kind:'solid',gold:'Solid yellow gold',c:'y',in:'y',bz:'y',bt:'pave',br:'pres',brn:'President',dial:'mal',dn:'Green malachite, diamond VI and IX',mk:'two',bp:'Box and papers',u:'ladies-rolex-president-278288-yellow-gold',why:'The showstopper: a green stone dial ringed with diamonds. Not for sale now, but you can join the waitlist.'}];
+const $=i=>document.getElementById(i),usd=n=>'$'+n.toLocaleString('en-US'),price=w=>w.p?usd(w.p):'Waitlist',year=w=>w.yr||w.yt;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+/* drawing */
+const M={y:['#a87420','#ffedb0','#dcae52','#8f5e14'],r:['#a5644c','#ffdfd0','#dc9f87','#8c4d38'],s:['#7d828b','#fbfcfd','#bfc4cb','#686d76'],w:['#8b8580','#fffdf8','#cfcac3','#76706a']};
+const D={champ:['#fdeeb5','#cd9d43'],peach:['#f3cf9f','#ac7440'],silver:['#ffffff','#c3c6cb'],slate:['#7b7a7b','#2b2a2c'],choc:['#8a5340','#2e150e'],mop:['#ffffff','#cfdcd6'],mal:['#1d9a5e','#045030']};
+$('defs').innerHTML=Object.entries(M).map(([k,c])=>`<linearGradient id="m${k}" x1="0" x2="1"><stop offset="0" stop-color="${c[0]}"/><stop offset=".3" stop-color="${c[1]}"/><stop offset=".62" stop-color="${c[2]}"/><stop offset="1" stop-color="${c[3]}"/></linearGradient><linearGradient id="v${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c[1]}"/><stop offset=".5" stop-color="${c[2]}"/><stop offset="1" stop-color="${c[0]}"/></linearGradient>`).join('')+Object.entries(D).map(([k,c])=>`<radialGradient id="d${k}" cx=".35" cy=".28" r=".9"><stop offset="0" stop-color="${c[0]}"/><stop offset="1" stop-color="${c[1]}"/></radialGradient>`).join('')+'<clipPath id="dc"><circle cx="150" cy="230" r="69"/></clipPath><clipPath id="bc"><path d="M107 0H193L198 230L193 460H107L102 230Z"/></clipPath>';
+const P=(a,r)=>[150+r*Math.sin(a*Math.PI/180),230-r*Math.cos(a*Math.PI/180)];
+const link=(x,y,w,h,m,r=2)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="url(#m${m})" stroke="#0004" stroke-width=".7"/>`;
+const gem=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="#8f95a1" stroke-width=".8"/><path d="M${x-r*.6} ${y}L${x} ${y-r*.6}L${x+r*.6} ${y}L${x} ${y+r*.6}Z" fill="#cfe3f2"/>`;
+const band=w=>{const h={pres:15,jub:13,oys:27,pearl:34}[w.br];let s='';for(let y=230%h-h;y<460;y+=h){
+ if(w.br==='jub')s+=link(102,y,28,h,w.c,4)+link(170,y,28,h,w.c,4)+[130,143.5,157].map(x=>link(x,y-h/2,13,h,w.in,5)).join('');
+ else if(w.br==='pearl')s+=link(102,y,25,h,w.c,9)+link(173,y,25,h,w.c,9)+link(127,y+h/2,7,h,w.in,3)+link(166,y+h/2,7,h,w.in,3)+link(134,y,32,h,w.in,8);
+ else{const e=w.br==='oys'?26:29;s+=link(102,y,e,h,w.c,w.br==='pres'?5:1)+link(198-e,y,e,h,w.c,w.br==='pres'?5:1);
+  if(w.in==='tri')s+=link(131,y+h/2,13,h,'y',1)+link(144,y+h/2,12,h,'w',1)+link(156,y+h/2,13,h,'r',1);else s+=link(102+e,y+h/2,96-2*e,h,w.in,w.br==='pres'?5:1)}}return s};
+const bezel=w=>{let s=`<circle cx="150" cy="230" r="78" fill="none" stroke="url(#v${w.bz})" stroke-width="17"/>`;
+ if(w.bt==='flute')s+=`<circle cx="150" cy="230" r="78" fill="none" stroke="${M[w.bz][3]}" stroke-width="15" stroke-dasharray="2.2 4.6068" opacity=".75"/><circle cx="150" cy="230" r="78" fill="none" stroke="#fff" stroke-width="15" stroke-dasharray="1.1 5.7068" stroke-dashoffset="-3" opacity=".7"/>`;
+ else s+=`<circle cx="150" cy="230" r="80" fill="none" stroke="#fff" stroke-width="3" opacity=".45"/>`;
+ if(w.bt==='pave')for(let a=0;a<360;a+=9)s+=gem(...P(a,78),5);if(w.bt==='scatter')for(let a=0;a<360;a+=15)s+=gem(...P(a,78),a%30?2.2:3.4);if(w.bt==='one')s+=gem(...P(0,78),6);return s+`<circle cx="150" cy="230" r="86.5" fill="none" stroke="#0005"/><circle cx="150" cy="230" r="69.5" fill="none" stroke="#0006"/>`};
+const R=['XII','I','II','III','IIII','V','VI','VII','VIII','IX','X','XI'];
+const G={6:[[-9,-7],[-7,-2],[-5,3],[-3,8],[-1,3],[1,-2],[3,-7],[8,-7],[8,-2],[8,3],[8,8]],9:[[-8,-7],[-8,-2],[-8,3],[-8,8],[-3,-7],[0,-3],[3,.5],[6,4],[9,8],[9,-7],[6,-3],[0,4],[-3,8]]};
+const stone=(i,x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})">${G[i].map(([p,q])=>gem(p,q,2)).join('')}</g>`;
+const marks=w=>{let s='';const g=w.in==='r'?'r':'y',col=w.dial==='mop'?'#8a641c':M[g][1];for(let i=0;i<12;i++){const a=i*30;if(i===3)continue;const[x,y]=P(a,56);
+ if(w.mk==='dia'&&i)s+=gem(x,y,4.3);
+ else if(w.mk==='two'){if(i===6||i===9)s+=stone(i,x,y,a)}
+ else if(w.mk.startsWith('rom')&&i){if(i===6&&w.mk==='rom')s+=stone(i,x,y,a);else s+=`<text transform="translate(${x} ${y}) rotate(${a})" text-anchor="middle" dy="5" font-family="Georgia,serif" font-weight="700" font-size="${w.mk==='rom'?14:13}" fill="${col}">${R[i]}</text>`}
+ else if(i)s+=`<rect x="148.3" y="166" width="3.4" height="17" transform="rotate(${a} 150 230)" fill="${M[g][2]}" stroke="${M[g][3]}" stroke-width=".7"/>`}
+ return s+`<path d="M145 168H155L150 182Z" fill="${M[g][2]}" stroke="${M[g][3]}" stroke-width=".7"/>`};
+const hand=(a,l,b,m)=>`<path d="M${150-b} 236L${150-b*.8} ${230-l+6}L150 ${230-l}L${150+b*.8} ${230-l+6}L${150+b} 236Z" transform="rotate(${a} 150 230)" fill="${M[m][2]}" stroke="${M[m][3]}" stroke-width=".9"/>`;
+const hands=(w,d)=>{const g=w.in==='r'?'r':'y',[h,m,s]=d?[d.getHours(),d.getMinutes(),d.getSeconds()]:[10,9,33];return hand((h%12)*30+m/2,36,3.4,g)+hand(m*6+s/10,55,2.8,g)+`<path d="M150 246V174" transform="rotate(${s*6} 150 230)" stroke="${M[g][3]}" stroke-width="1.5"/><circle cx="150" cy="230" r="4.5" fill="${M[g][1]}" stroke="${M[g][3]}"/>`};
+const draw=(w,live)=>{const now=live?new Date():null,z=live?1:w.mm/31;
+ return `<svg viewBox="40 ${live?20:60} 220 ${live?420:340}" role="img" aria-label="Drawing of ${w.n}, ${w.gold.toLowerCase()}, ${w.dn.toLowerCase()} dial"><g transform="translate(150 230) scale(${z}) translate(-150 -230)"><g clip-path="url(#bc)">${band(w)}</g>
+ <path d="M96 128Q150 142 204 128L226 176Q250 230 226 284L204 332Q150 318 96 332L74 284Q50 230 74 176Z" fill="url(#m${w.c})" stroke="#0005"/><rect x="238" y="219" width="13" height="22" rx="3" fill="url(#m${w.bz})" stroke="#0005"/><path d="M239 224h11M239 228h11M239 232h11M239 236h11" stroke="#0005"/>
+ ${bezel(w)}<circle cx="150" cy="230" r="69" fill="url(#d${w.dial})"/>${w.dial==='mal'?`<g clip-path="url(#dc)" fill="none" stroke="#043d26" opacity=".6">${Array.from({length:20},(_,i)=>`<path d="M78 ${163+i*7}q36 ${i%3-3} 72 0t72 0" stroke-width="${1+i%4}"/>`).join('')}</g>`:w.dial==='mop'?'<g clip-path="url(#dc)" opacity=".5"><ellipse cx="125" cy="205" rx="45" ry="18" fill="#f9dbe4" transform="rotate(-30 125 205)"/><ellipse cx="178" cy="262" rx="40" ry="16" fill="#cdeee6" transform="rotate(-25 178 262)"/></g>':''}
+ ${marks(w)}<rect x="193" y="221" width="22" height="18" rx="3" fill="#fff" stroke="#8a7a5a"/><text x="204" y="235" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="700" fill="#222">${now?now.getDate():31}</text>
+ <g class="hd">${hands(w,now)}</g><path d="M96 190A67 67 0 0 1 150 163A67 67 0 0 0 96 190Z" fill="#fff" opacity=".35"/></g></svg>`};
+/* state */
+let cur=store.get('w-cur','189178'),fav=store.get('w-fav',[]),pick=store.get('w-pick',null),cmp=store.get('w-cmp',['189178','195467','193826']),type='all';
+const by=id=>W.find(w=>w.id===id);if(!by(cur))cur=W[0].id;
+const T=[['all','All gold'],['solid','Solid gold'],['yellow','Yellow gold and steel'],['rose','Rose gold and steel']];
+$('chips').innerHTML=T.map(([k,l])=>`<button data-k="${k}">${l}</button>`).join('');
+const hero=()=>{const w=by(cur);$('big').innerHTML=draw(w,true);
+ $('info').innerHTML=`<h2>${w.n}</h2><p>${w.why}</p><p class="price">${w.p?usd(w.p):'Waitlist only'}</p><small>${w.p?'Listed price, December 25, 2026':'No price is shown for sold watches'}</small>
+ <dl>${[['Metal',w.gold],['Size',w.mm+'mm'],['Dial',w.dn],['Bracelet',w.brn],['Year',year(w)],['Comes with',w.bp],['Model','Datejust '+w.ref],['Condition','Excellent, per listing']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>
+ <div class="acts"><button class="gold" id="one">${pick===w.id?'Undo my choice':'This is the one'}</button><button class="line" id="hf">${fav.includes(w.id)?'♥ Favorite':'♡ Add to favorites'}</button><a class="btn line" href="${B+w.u}.html" target="_blank" rel="noopener">See real photos</a></div>`;
+ $('one').onclick=()=>{pick=pick===w.id?null:w.id;store.set('w-pick',pick);all()};$('hf').onclick=()=>heart(w.id)};
+const list=()=>{const mx=+$('max').value,s=$('sort').value;let l=W.filter(w=>(type==='all'||w.kind===type)&&(!w.p||w.p<=mx)&&(!$('mm').checked||w.mm===31)&&(!$('av').checked||w.p)&&(!$('fav').checked||fav.includes(w.id)));
+ if(s==='low')l.sort((a,b)=>(a.p||1e9)-(b.p||1e9));if(s==='high')l.sort((a,b)=>(b.p||0)-(a.p||0));if(s==='new')l.sort((a,b)=>(b.yr||2011)-(a.yr||2011));return l};
+const grid=()=>{const l=list();$('maxv').textContent=usd(+$('max').value);$('count').textContent=l.length?`${l.length} of ${W.length} watches`:'No watches match. Try a higher price or clear a filter.';
+ document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===type));
+ $('grid').innerHTML=l.map(w=>`<article class="card ${w.id===cur?'on':''}"><button class="see" data-see="${w.id}">${draw(w)}<div class="t"><h3>${w.n}</h3><p>${w.gold}, ${w.mm}mm, ${year(w)}</p><b>${pick===w.id?'♥ ':''}${price(w)}</b></div></button><button class="love" data-love="${w.id}" aria-pressed="${fav.includes(w.id)}" aria-label="Favorite ${w.n}">${fav.includes(w.id)?'♥':'♡'}</button><label class="ck cmp" for="c${w.id}"><input type="checkbox" id="c${w.id}" data-cmp="${w.id}" ${cmp.includes(w.id)?'checked':''}>Compare</label></article>`).join('')};
+const table=()=>{const c=cmp.map(by).filter(Boolean);$('cnote').textContent=c.length<2?'Tick "Compare" on two or three watches to see them together here.':'Untick a watch above to swap it. You can compare up to three.';
+ $('ctab').innerHTML=c.length?`<table><thead><tr><td></td>${c.map(w=>`<th scope="col">${draw(w)}${w.n}</th>`).join('')}</tr></thead><tbody>${[['Price',price],['Metal',w=>w.gold],['Size',w=>w.mm+'mm'],['Dial',w=>w.dn],['Bracelet',w=>w.brn],['Year',year],['Comes with',w=>w.bp]].map(([h,f])=>`<tr><th scope="row">${h}</th>${c.map(w=>`<td>${f(w)}</td>`).join('')}</tr>`).join('')}</tbody></table>`:''};
+const text=()=>{const o=[pick&&by(pick),...fav.filter(i=>i!==pick).map(by)].filter(Boolean);return(pick?"My dream watch, then my other favorites:\n\n":"My favorite watches so far:\n\n")+o.map((w,i)=>`${i+1}. ${w.n} (Rolex Datejust ${w.ref}, ${w.mm}mm, ${w.gold.toLowerCase()}, ${year(w)}): ${price(w)}\n${B+w.u}.html`).join('\n\n')};
+const foot=()=>{const n=fav.filter(i=>i!==pick).length;$('pt').textContent=pick?`It's the ${by(pick).n}!`:'Found the one?';$('pp').textContent=pick?`Copy the list to send your choice${n?` and ${n} other favorite${n>1?'s':''}`:''}, with links.`:n?`${n} favorite${n>1?'s':''} saved so far. Choose "This is the one" on any watch when you are sure.`:'Tap the heart on watches you like, then choose "This is the one" on your favorite.';$('copy').hidden=!pick&&!n;$('copy').textContent='Copy my list';$('note').hidden=true};
+const all=()=>{hero();grid();table();foot()};
+const heart=id=>{fav=fav.includes(id)?fav.filter(i=>i!==id):[...fav,id];store.set('w-fav',fav);all()};
+$('grid').onclick=e=>{const s=e.target.closest('[data-see]'),l=e.target.closest('[data-love]');if(l){heart(l.dataset.love);document.querySelector(`[data-love="${l.dataset.love}"]`)?.focus()}else if(s){cur=s.dataset.see;store.set('w-cur',cur);hero();grid();$('hero').scrollIntoView();}};
+$('grid').onchange=e=>{const i=e.target.dataset.cmp;if(!i)return;cmp=e.target.checked?[...cmp,i].slice(-3):cmp.filter(x=>x!==i);store.set('w-cmp',cmp);grid();table();$('c'+i)?.focus()};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(b){type=b.dataset.k;grid()}};
+for(const i of['max','sort','mm','av','fav'])$(i).oninput=grid;
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(text());$('copy').textContent='Copied'}catch{$('note').value=text();$('note').hidden=false;$('note').select()}};
+$('sizes').innerHTML=[[24.26,'US quarter','q'],[26,'26mm'],[29,'29mm'],[31,'31mm']].map(([m,l,q])=>`<div><i class="${q||''}" style="width:${m*3.6}px;height:${m*3.6}px"></i>${l}</div>`).join('');
+all();setInterval(()=>{const h=document.querySelector('#big .hd');if(h&&!document.hidden)h.innerHTML=hands(by(cur),new Date())},1000);
+}</script></body></html>
